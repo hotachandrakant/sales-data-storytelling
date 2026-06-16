@@ -1,0 +1,7 @@
+# Core data stack for the E-Commerce Analytics project
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+scipy>=1.11
